@@ -44,7 +44,7 @@ def main():
 
     # list recordings
     recordings = os.listdir(args.dataset_path)
-    recordings = np.array(recordings, np.object)
+    recordings = np.array(recordings, object)
     recordings = recordings[[os.path.isdir(os.path.join(args.dataset_path, r)) for r in recordings]]
     recordings.sort()
 
@@ -161,17 +161,17 @@ def main():
     reference['labelTest'] = reference['labelTest'].flatten()
 
     # Find mapping
-    mKey = np.array(['%05d_%05d' % (rec, frame) for rec, frame in zip(meta['labelRecNum'], meta['frameIndex'])], np.object)
-    rKey = np.array(['%05d_%05d' % (rec, frame) for rec, frame in zip(reference['labelRecNum'], reference['frameIndex'])], np.object)
+    mKey = np.array(['%05d_%05d' % (rec, frame) for rec, frame in zip(meta['labelRecNum'], meta['frameIndex'])], object)
+    rKey = np.array(['%05d_%05d' % (rec, frame) for rec, frame in zip(reference['labelRecNum'], reference['frameIndex'])], object)
     mIndex = {k: i for i,k in enumerate(mKey)}
     rIndex = {k: i for i,k in enumerate(rKey)}
-    mToR = np.zeros((len(mKey,)),int) - 1
+    mToR = np.zeros((len(mKey),), int) - 1
     for i,k in enumerate(mKey):
         if k in rIndex:
             mToR[i] = rIndex[k]
         else:
             logError('Did not find rec_frame %s from the new dataset in the reference dataset!' % k)
-    rToM = np.zeros((len(rKey,)),int) - 1
+    rToM = np.zeros((len(rKey),), int) - 1
     for i,k in enumerate(rKey):
         if k in mIndex:
             rToM[i] = mIndex[k]
@@ -180,9 +180,9 @@ def main():
             #break
 
     # Copy split from reference
-    meta['labelTrain'] = np.zeros((len(meta['labelRecNum'],)),np.bool)
-    meta['labelVal'] = np.ones((len(meta['labelRecNum'],)),np.bool) # default choice
-    meta['labelTest'] = np.zeros((len(meta['labelRecNum'],)),np.bool)
+    meta['labelTrain'] = np.zeros((len(meta['labelRecNum']),), bool)
+    meta['labelVal'] = np.ones((len(meta['labelRecNum']),), bool) # default choice
+    meta['labelTest'] = np.zeros((len(meta['labelRecNum']),), bool)
 
     validMappingMask = mToR >= 0
     meta['labelTrain'][validMappingMask] = reference['labelTrain'][mToR[validMappingMask]]

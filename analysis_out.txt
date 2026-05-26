@@ -1,0 +1,21 @@
+ROWS 211
+parse_ok {'[1': 205, 'no_face_mlkit_miss': 3, '224': 2, '169': 1}
+stable_frame {'mlkit': 185, 'reused': 20, 'no_face': 3, '3': 2, 'nan': 1}
+display_mapped {'[1': 205, 'nan': 4, '224': 2}
+in_domain {'mlkit_media': 160, 'mlkit': 22, 'reused': 20, 'no_face': 3, 'mlkit_raw_fallback': 3, '[1': 2, 'nan': 1}
+target_idx {480: 211}
+lat {'min': 3, 'median': 3.0, 'p95': 3.0, 'max': 575}
+boundary_rows 0
+JUMPS raw_min_x thr 364.000000 count 11
+jump raw_min_x row 133 prev {'frame_id': 480, 'raw_min_x': 782, 'raw_max_x': 2, 'raw_min_y': 4, 'raw_max_y': nan, 'mapped_nx': 25.0, 'mapped_ny': nan} curr {'frame_id': 480, 'raw_min_x': 249, 'raw_max_x': 2, 'raw_min_y': 4, 'raw_max_y': nan, 'mapped_nx': 25.0, 'mapped_ny': nan} delta {'raw_min_x': 533.0, 'raw_max_x': 0.0, 'raw_min_y': 0.0, 'raw_max_y': nan, 'mapped_nx': 0.0, 'mapped_ny': nan}
+jump raw_min_x row 134 prev {'frame_id': 480, 'raw_min_x': 249, 'raw_max_x': 2, 'raw_min_y': 4, 'raw_max_y': nan, 'mapped_nx': 25.0, 'mapped_ny': nan} curr {'frame_id': 480, 'raw_min_x': 666, 'raw_max_x': 2, 'raw_min_y': 4, 'raw_max_y': nan, 'mapped_nx': 25.0, 'mapped_ny': nan} delta {'raw_min_x': 417.0, 'raw_max_x': 0.0, 'raw_min_y': 0.0, 'raw_max_y': nan, 'mapped_nx': 0.0, 'mapped_ny': nan}
+jump raw_min_x row 138 prev {'frame_id': 480, 'raw_min_x': 231, 'raw_max_x': 2, 'raw_min_y': 4, 'raw_max_y': nan, 'mapped_nx': 25.0, 'mapped_ny': nan} curr {'frame_id': 480, 'raw_min_x': 605, 'raw_max_x': 2, 'raw_min_y': 4, 'raw_max_y': nan, 'mapped_nx': 25.0, 'mapped_ny': nan} delta {'raw_min_x': 374.0, 'raw_max_x': 0.0, 'raw_min_y': 0.0, 'raw_max_y': nan, 'mapped_nx': 0.0, 'mapped_ny': nan}
+jump raw_min_x row 152 prev {'frame_id': 480, 'raw_min_x': 273, 'raw_max_x': 2, 'raw_min_y': 4, 'raw_max_y': nan, 'mapped_nx': 25.0, 'mapped_ny': nan} curr {'frame_id': 480, 'raw_min_x': 744, 'raw_max_x': 2, 'raw_min_y': 4, 'raw_max_y': nan, 'mapped_nx': 25.0, 'mapped_ny': nan} delta {'raw_min_x': 471.0, 'raw_max_x': 0.0, 'raw_min_y': 0.0, 'raw_max_y': nan, 'mapped_nx': 0.0, 'mapped_ny': nan}
+jump raw_min_x row 166 prev {'frame_id': 480, 'raw_min_x': 184, 'raw_max_x': 3, 'raw_min_y': 4, 'raw_max_y': nan, 'mapped_nx': 25.0, 'mapped_ny': nan} curr {'frame_id': 480, 'raw_min_x': 687, 'raw_max_x': 2, 'raw_min_y': 4, 'raw_max_y': nan, 'mapped_nx': 25.0, 'mapped_ny': nan} delta {'raw_min_x': 503.0, 'raw_max_x': 1.0, 'raw_min_y': 0.0, 'raw_max_y': nan, 'mapped_nx': 0.0, 'mapped_ny': nan}
+jump raw_min_x row 167 prev {'frame_id': 480, 'raw_min_x': 687, 'raw_max_x': 2, 'raw_min_y': 4, 'raw_max_y': nan, 'mapped_nx': 25.0, 'mapped_ny': nan} curr {'frame_id': 480, 'raw_min_x': 246, 'raw_max_x': 2, 'raw_min_y': 4, 'raw_max_y': nan, 'mapped_nx': 25.0, 'mapped_ny': nan} delta {'raw_min_x': 441.0, 'raw_max_x': 0.0, 'raw_min_y': 0.0, 'raw_max_y': nan, 'mapped_nx': 0.0, 'mapped_ny': nan}
+JUMPS raw_max_x thr 20.000000 count 0
+JUMPS raw_min_y thr 20.000000 count 0
+JUMPS raw_max_y thr 20.000000 count 0
+JUMPS mapped_nx thr 0.250000 count 0
+JUMPS mapped_ny thr 0.250000 count 0
+second_csv_exists True e:\xwechat_files\wxid_n8ulfhw6k9th22_4c15\msg\file\2026-04\gaze_data_1777445914248.csv

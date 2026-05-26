@@ -55,9 +55,10 @@ args = parser.parse_args()
 doLoad = not args.reset # Load checkpoint at the beginning
 doTest = args.sink # Only run test, no training
 
-workers = 16
+workers = 4
 epochs = 25
-batch_size = torch.cuda.device_count()*100 # Change if out of cuda memory
+# Reduce default batch size to avoid OOM; adjust if you have more GPU memory
+batch_size = 32
 
 base_lr = 0.0001
 momentum = 0.9
@@ -205,6 +206,11 @@ def validate(val_loader, model, criterion, epoch):
 
     # switch to evaluate mode
     model.eval()
+    # free cached memory before validation to reduce OOM risk
+    try:
+        torch.cuda.empty_cache()
+    except:
+        pass
     end = time.time()
 
 
