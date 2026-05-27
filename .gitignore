@@ -1,2 +1,49 @@
-/pytorch/__pycache__/*.pyc
-/pytorch/__pycache__
+# ========== Python ==========
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# ========== 大日志文件 ==========
+pytorch/*.log
+pytorch/prepare.log
+*.log
+
+# ========== Conda / 虚拟环境（绝对不能进 git）==========
+.conda/
+venv/
+env/
+.venv/
+
+# ========== Android build 产物 ==========
+Gazecapture_app/app/build/
+Gazecapture_app/build/
+Gazecapture_app/.gradle/
+Gazecapture_app/app/release/
+Gazecapture_app/local.properties
+Gazecapture_app/.cxx/
+*.apk
+*.aab
+
+# ========== IDE ==========
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# ========== 操作系统 ==========
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========== 临时 / 备份 ==========
+*.tmp
+*.bak
+*.swp
+*~
+
+# ========== 数据集大文件 ==========
+datacal/cache/
+*.mat.bak
