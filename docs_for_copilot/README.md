@@ -36,6 +36,10 @@
 | `06_calibration_strategies.md` | 校准策略全景：8 种候选 + 决策树（P2/P3 用） |
 | `07_adb_cookbook.md` | **adb / 取日志固定操作手册**（AI 必引用，不许发明新命令） |
 | `08_stage_log_prompt.md` | 阶段工作记录 prompt（用户工具，AI 跑偏时触发审思维） |
+| `09_calibration_research.md` | **校准方法调研报告**：基于 iTracker 论文 + Google Nature 2020 + 综述。结论：当前 affine 偏离主流，应上 SVR/KRR |
+| `10_research_roadmap.md` | **研究路线图**（备用，论文取向）：旧系统结案 + 新系统 4 阶段（规范→原型→实验→论文）|
+| `11_new_app_spec.md` | **新 App 阶段 1 规格说明书**（实施前必读） |
+| `12_mci_tool_roadmap.md` | **当前主线**：MCI 工具路线图（阶段 1 主攻 + 阶段 2 铺路） |
 
 ## 路线图总览（新版本）
 
